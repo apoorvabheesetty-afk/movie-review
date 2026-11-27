@@ -1,0 +1,6 @@
+{
+  "name": "Movie Review Sentiment Analysis System",
+  "description": "An AI-powered Movie Review Sentiment Analysis System using Natural Language Processing techniques to classify reviews into Positive, Negative, and Neutral sentiments with confidence scores and interactive Chart.js visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
